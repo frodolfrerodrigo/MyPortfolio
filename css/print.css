@@ -1,0 +1,93 @@
+/* ==========================================================================
+   PRINT STYLESHEET — CLEAN ATS-FRIENDLY RESUME EXPORT
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  body > *:not(#printResumeSheet) {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-family: 'Inter', Arial, sans-serif !important;
+    font-size: 10.5pt !important;
+    line-height: 1.48 !important;
+  }
+
+  #printResumeSheet {
+    display: block !important;
+    color: #0f172a !important;
+  }
+
+  .pr-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #1d4ed8;
+    padding-bottom: 10pt;
+    margin-bottom: 12pt;
+  }
+
+  .pr-header h1 {
+    font-size: 18pt;
+    margin: 0 0 2pt;
+    color: #0f172a;
+  }
+
+  .pr-role {
+    font-size: 11pt;
+    font-weight: 600;
+    color: #1d4ed8;
+  }
+
+  .pr-contact {
+    text-align: right;
+    font-size: 9pt;
+    color: #334155;
+    line-height: 1.45;
+  }
+
+  .pr-section {
+    margin-bottom: 12pt;
+    break-inside: avoid;
+  }
+
+  .pr-section h2 {
+    font-size: 9.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #1d4ed8;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 3pt;
+    margin-bottom: 7pt;
+  }
+
+  .pr-item {
+    margin-bottom: 7pt;
+  }
+
+  .pr-item-head {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 10pt;
+  }
+
+  .pr-item-sub {
+    font-size: 9pt;
+    color: #475569;
+    margin-bottom: 2pt;
+  }
+
+  .pr-skills-line {
+    font-size: 9.5pt;
+    color: #1e293b;
+    margin-bottom: 4pt;
+  }
+}
